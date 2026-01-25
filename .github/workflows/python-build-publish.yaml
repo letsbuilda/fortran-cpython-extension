@@ -8,6 +8,9 @@ on:
     types:
       - published
 
+permissions:
+  contents: read
+
 jobs:
   build_wheels:
     name: Build wheels on ${{ matrix.os }}
@@ -59,7 +62,7 @@ jobs:
           path: dist
           merge-multiple: true
 
-      - name: "Publish distribution 📦 to PyPI"
+      - name: Publish distribution 📦 to PyPI
         uses: pypa/gh-action-pypi-publish@81e9d935c883d0b210363ab89cf05f3894778450 # v1.8.14
         with:
           skip-existing: true
