@@ -6,7 +6,7 @@ readme = "README.md"
 requires-python = ">=3.8"
 license = {file = "LICENSE"}
 authors = [
-  {name = "Bradley Reynolds", email = "bradley.reynolds@darbia.dev"},
+  {name = "Bradley Reynolds", email = "bradley.reynolds@tailstory.dev"},
 ]
 
 [build-system]
